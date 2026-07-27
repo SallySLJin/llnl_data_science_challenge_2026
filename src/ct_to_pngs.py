@@ -9,10 +9,10 @@ import tifffile
 
 # Change these paths when converting a different CT TIFF stack or NPY volume.
 VOLUME_PATH = Path(
-    "data/unitcell/"
-    "unitcell.npy"
+    "outputs/9x9x9_octet_lattice_orientation/"
+    "material_mask.npy"
 )
-OUTPUT_DIR = Path("pngs/unitcell")
+OUTPUT_DIR = Path("pngs/outputs/9x9x9_octet_lattice_orientation")
 
 
 def load_volume(volume_path: Path) -> np.ndarray:
